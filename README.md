@@ -1,15 +1,22 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Tushar Keshari
 ======================================================================================================================================
 
-Web Developer and App Developer and Freelancer
+Software Engineer at Mastercar
 ----------------------------------------------
 
-I am Tushar Keshari, a dedicated and ambitious Final year B.Tech student with majors in Electronics and Communication Engineering and a minor degree in CSE at SVNIT, Surat. I am proficient in C, C++, and Java programming languages, with expertise in frameworks like ReactJS, NodeJS, and React Native, as well as MERN stack development and Android development. My passion for technology and innovation is reflected in the projects and achievements I have made throughout my academic journey. I am eager to embrace new opportunities and technologies and am always looking forward to learning.
+🎓 B.Tech.graduate in Electronics & Communication Engineering from NIT Surat with a strong academic record (CGPA 8.45/10). Alongside my core engineering studies, I pursued a Minor in Computer Science & Engineering, sharpening my skills in Data Structures, Algorithms, Database Management, OS, and Computer Networks.
+ 
+💻 Experienced in Java, Spring Boot, React Native, MongoDB, Express, Oracle, RESTful APIs, and building scalable backend systems & full-stack applications. I’ve contributed to impactful projects like MindBend 2024, SVNIT’s flagship tech fest platform, and developed cross-platform solutions during internships at MasterCard and Atlas Software Technologies.
+
+Secured 98.51 percentile in JEE Mains 2021 (Top 1.5% nationwide).
+
+I thrive at the intersection of engineering fundamentals and software innovation, aiming to build solutions that are both technically robust and user-centric.
+
+Topmate link: https://topmate.io/keshari10
 
 * 🌍  I'm based in India
-* 🖥️  See my portfolio at [My Portfolio](http://keshari-portfolio.vercel.app/)
+* 🖥️  See my portfolio at [My Portfolio](https://portfolio-pi-six-60.vercel.app/)
 * ✉️  You can contact me at [tusharkeshari3202@gmail.com](mailto:tusharkeshari3202@gmail.com)
-* 🧠  I'm learning React Native and App development
 * 🤝  I'm open to collaborating on for a freelancing project
 
 <a href="https://www.github.com/Tushar-Keshari" target="_blank" rel="noreferrer"><img
