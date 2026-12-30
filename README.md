@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Tushar Keshari
 ======================================================================================================================================
 
-Software Engineer at Mastercar
+Software Engineer at Mastercard
 ----------------------------------------------
 
 🎓 B.Tech.graduate in Electronics & Communication Engineering from NIT Surat with a strong academic record (CGPA 8.45/10). Alongside my core engineering studies, I pursued a Minor in Computer Science & Engineering, sharpening my skills in Data Structures, Algorithms, Database Management, OS, and Computer Networks.
